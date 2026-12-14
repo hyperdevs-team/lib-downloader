@@ -23,7 +23,7 @@ and writes an XcodeGen target template that links them:
 Add the gem to the app's `Gemfile`:
 
 ```ruby
-gem 'lib_downloader', git: 'https://github.com/hyperdevs-team/lib-downloader', tag: 'v1.0.0'
+gem 'lib_downloader', git: 'https://github.com/hyperdevs-team/lib-downloader', tag: '1.0.0'
 ```
 
 ## Set up an app

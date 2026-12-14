@@ -15,4 +15,4 @@ All notable changes to this project are documented here. The format follows
 - The framework inside an XCFramework is looked up, so one named differently from its
   XCFramework is linked correctly.
 
-[1.0.0]: https://github.com/hyperdevs-team/lib-downloader/releases/tag/v1.0.0
+[1.0.0]: https://github.com/hyperdevs-team/lib-downloader/releases/tag/1.0.0
